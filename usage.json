@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "package": "@x12i/ui-toolkit",
+  "packageVersion": "0.1.1",
+  "npmUrl": "https://www.npmjs.com/package/@x12i/ui-toolkit",
+  "usageRepository": "https://github.com/x12i-sdk/ui-toolkit",
+  "sourceRepository": null,
+  "sourceCommit": null,
+  "sourcePackageDirectory": null,
+  "example": {
+    "title": "Load the package and list exports",
+    "entrypoint": "src/index.mjs",
+    "command": "npm start",
+    "requiresCredentials": false,
+    "validation": "pending",
+    "isolatedInstallation": true
+  },
+  "npmPackages": [
+    "@x12i/ui-toolkit"
+  ],
+  "publisher": "x12i-wire-agent"
+}
